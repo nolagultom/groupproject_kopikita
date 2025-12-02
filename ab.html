@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Kita - Selamat Datang</title> 
+    
+    <link href="proyek.css" rel="stylesheet">  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- CSS INTERNAL (PUNYA NOLA BAGIAN CERITA) -->
+    <style>
+        body {
+          margin: 0;
+          background-color: #fdfbf5;
+          color: #3b2e2a;
+          font-family: 'Montserrat', sans-serif;
+        }
+
+        .tentang-section {
+          background: linear-gradient(135deg, #f8efe6 0%, #fdfbf5 100%);
+          padding: 90px 20px;
+          text-align: center;
+          position: relative;
+          overflow: hidden;
+        }
+        .tentang-content {
+          max-width: 800px;
+          margin: auto;
+        }
+        .tentang-content h2 {
+          font-family: 'Playfair Display', serif;
+          font-size: 2.5rem;
+          color: #4b3832;
+        }
+        .tentang-content h2 span {
+          color: #b48b62;
+        }
+        .tentang-content p {
+          font-size: 1.05rem;
+          line-height: 1.8;
+          color: #5b4b45;
+        }
+        .btn-about {
+          display: inline-block;
+          padding: 12px 28px;
+          background-color: #4b3832;
+          color: #fff;
+          border-radius: 25px;
+          font-weight: 600;
+          text-decoration: none;
+        }
+        .btn-about:hover {
+          background-color: #b48b62;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR - ANNE -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Kopi Kita</a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#beranda" class="active">Beranda</a></li>
+                    <li><a href="#cerita">Cerita Kami</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#testimoni">Testimoni</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+                
+                <a href="#login" class="btn-login" id="nav-login-btn">Login</a>
+                <a href="#" class="btn-login" id="nav-logout-btn" style="display:none;">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BERANDA - WA SITI -->
+    <section id="beranda">
+        <div class="beranda-content">
+            <h1>Selamat Datang di <span>Kopi Kita</span></h1>
+            <p>Ketenangan dalam setiap cangkir — tempat di mana aroma kopi bertemu dengan kehangatan suasana.</p>
+            <a href="#menu" class="btn-utama">Lihat Menu</a>
+        </div>
+    </section>
+
+    <!-- CERITA - NOLA -->
+    <section id="cerita" class="tentang-section">
+        <div class="tentang-content">
+            <h2>Tentang <span>Kopi Kita</span></h2>
+            <p><strong>Kopi Kita</strong> lahir dari keinginan untuk menghadirkan lebih dari sekadar secangkir kopi...</p>
+            <p>Dari biji kopi pilihan petani Nusantara, kami menghadirkan cita rasa yang otentik...</p>
+            <p>Selamat datang di <em>Kopi Kita</em> — tempat cerita dimulai dengan secangkir kopi.</p>
+            <a href="#menu" class="btn-about">Jelajahi Menu Kami</a>
+        </div>
+    </section>
+
+    <!-- MENU - NAZIFA -->
+    <section id="menu">
+        <h2>Menu Kami</h2>
+
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="menu-info">
+                    <h3>Kopi Hitam</h3>
+                    <p>Aroma khas kopi lokal yang diseduh sempurna.</p>
+                    <span>Rp 18.000</span>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-info">
+                    <h3>Cappuccino</h3>
+                    <p>Kopi susu lembut dengan busa creamy.</p>
+                    <span>Rp 25.000</span>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-info">
+                    <h3>Caffè Latte</h3>
+                    <p>Perpaduan espresso dan susu hangat.</p>
+                    <span>Rp 27.000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI - ANDIKA -->
+    <div id="testimoni" class="testimoni-container">
+        <h2>Testimoni Kopi Kita</h2>
+
+        <div class="testimoni-list">
+            <div class="card">
+                <div class="profile-name">Pak Asep</div>
+                <p>Layanan sangat memuaskan! Respon cepat dan hasilnya di atas ekspektasi.</p>
+            </div>
+
+            <div class="card">
+                <div class="profile-name">Fandi</div>
+                <p>Kopi ini sangat rekomen, pelayanannya baik dan komunikasinya enak.</p>
+            </div>
+
+            <div class="card">
+                <div class="profile-name">Nazifa</div>
+                <p>Harga terjangkau tapi kualitas kopinya mantap. Terima kasih!</p>
+            </div>
+        </div>
+    </div>
+
+<!--  -->
+    <!-- KONTAK - HABIBI (CSS INLINE) -->
+    <header>
+        <div id="kontak">
+            <main style="max-width:800px; margin:40px auto; background:white; padding:30px; border-radius:10px; box-shadow:0 3px 10px rgba(0,0,0,0.15);">
+
+                <h2 style="text-align:center; font-size:28px; margin-bottom:10px; color:#5b3924;">Hubungi Kami</h2>
+                <p style="text-align:center; font-style:italic; margin-bottom:30px;">Ingin bertanya atau memberi saran? Kirim pesan melalui formulir di bawah ini!</p>
+
+                <form style="width:100%;">
+                    <label style="font-weight:bold;">Nama:</label><br>
+                    <input type="text" style="width:100%; padding:10px; border:1px solid #bfa58a; margin:8px 0;"><br>
+
+                    <label style="font-weight:bold;">Email:</label><br>
+                    <input type="email" style="width:100%; padding:10px; border:1px solid #bfa58a; margin:8px 0;"><br>
+
+                    <label style="font-weight:bold;">Pesan:</label><br>
+                    <textarea rows="5" style="width:100%; padding:10px; border:1px solid #bfa58a; margin:8px 0;"></textarea><br>
+
+                    <button type="submit" style="background:#5b3924; color:white; padding:12px 20px; border:none; border-radius:5px;">Kirim Pesan</button>
+                </form>
+
+                <section style="margin-top:40px; background:#fff4e3; padding:20px; border-radius:10px;">
+                    <h3 style="color:#5b3924;">Alamat & Kontak</h3>
+                    <p>📍 Jl. H. Jokowi No. 10, Pekanbaru</p>
+                </section>
+
+            </main>
+        </div>
+    </header>
+
+    <!-- login -->
+    <!-- MODAL LOGIN -->
+<div id="login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" id="close-login">&times;</span>
+        <h2>Login</h2>
+        <form id="login-form">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Masuk</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    // Script untuk buka tutup modal
+    const loginBtn = document.getElementById('nav-login-btn');
+    const logoutBtn = document.getElementById('nav-logout-btn');
+    const modal = document.getElementById('login-modal');
+    const closeBtn = document.getElementById('close-login');
+
+    loginBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        modal.style.display = 'block';
+    });
+
+    closeBtn.addEventListener('click', function() {
+        modal.style.display = 'none';
+    });
+
+    window.addEventListener('click', function(e) {
+        if (e.target == modal) {
+            modal.style.display = 'none';
+        }
+    });
+
+    // Contoh login sederhana (tanpa backend)
+    const loginForm = document.getElementById('login-form');
+    loginForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const username = document.getElementById('username').value;
+        const password = document.getElementById('password').value;
+
+        if(username === 'admin' && password === '123') {
+            alert('Login berhasil!');
+            modal.style.display = 'none';
+            loginBtn.style.display = 'none';
+            logoutBtn.style.display = 'inline-block';
+        } else {
+            alert('Username atau password salah!');
+        }
+    });
+
+    logoutBtn.addEventListener('click', function() {
+        logoutBtn.style.display = 'none';
+        loginBtn.style.display = 'inline-block';
+        alert('Berhasil logout!');
+    });
+</script>
+
+    <!-- FOOTER - ANNE -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+
+                <div class="footer-column">
+                    <h3 class="logo-footer">Kopi Kita</h3>
+                    <p>Jalan Ahmad Yani No.42A<br>Pekanbaru, Indonesia</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Navigasi</h3>
+                    <ul>
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#cerita">Cerita Kami</a></li>
+                        <li><a href="#testimoni">Testimoni</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kopi Kita. Semua Hak Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
